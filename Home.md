@@ -10,3 +10,4 @@ Potentially helpful links with background on oschmod:
 * [stackoverflow Setting folder permissions in Windows using Python](https://stackoverflow.com/questions/12168110/setting-folder-permissions-in-windows-using-python)
 * [stat permission constants](https://docs.python.org/3/library/stat.html#stat.S_IRWXU)
 * [os.chmod() docs](https://docs.python.org/3/library/os.html#os.chmod)
+* [chmod on Wikipedia](https://en.wikipedia.org/wiki/Chmod)
