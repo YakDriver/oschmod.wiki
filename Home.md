@@ -1,0 +1,10 @@
+Welcome to the oschmod wiki!
+
+Potentially helpful links with background on oschmod:
+
+* [Tim Golden pywin32 Docs](http://timgolden.me.uk/pywin32-docs/contents.html)
+* [Windows ACE Inheritance](https://docs.microsoft.com/en-us/windows/win32/secauthz/ace-inheritance-rules)
+* [Win32 Constants](http://timgolden.me.uk/pywin32-docs/win32_constants.html)
+* [stackoverflow Remove file permissions on windows with Python](https://stackoverflow.com/questions/22843374/remove-file-permissions-on-windows-with-python)
+* [Old but helpful demos of pywin32 security](https://github.com/mhammond/pywin32/tree/master/win32/Demos/security)
+* [stackoverflow Setting folder permissions in Windows using Python](https://stackoverflow.com/questions/12168110/setting-folder-permissions-in-windows-using-python)
