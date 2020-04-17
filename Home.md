@@ -11,3 +11,4 @@ Potentially helpful links with background on oschmod:
 * [stat permission constants](https://docs.python.org/3/library/stat.html#stat.S_IRWXU)
 * [os.chmod() docs](https://docs.python.org/3/library/os.html#os.chmod)
 * [chmod on Wikipedia](https://en.wikipedia.org/wiki/Chmod)
+* [info on system/nt authority](https://superuser.com/questions/276388/what-is-the-system-group-in-windows-7)
