@@ -1,5 +1,7 @@
 Welcome to the oschmod wiki!
 
+**oschmod** is a tool that allows you to set consistent permissions across Windows, Linux and macOS. For more information on usage, see the [main repository](https://github.com/YakDriver/oschmod). This wiki has currently has only background information on permissions.
+
 Potentially helpful links with background on oschmod:
 
 * [Tim Golden pywin32 Docs](http://timgolden.me.uk/pywin32-docs/contents.html)
